@@ -2,6 +2,19 @@
 
 [Claude Code Playbook](https://docs.claude-hunt.com) 강의의 실습용 저장소입니다. Next.js 와 shadcn/ui 로 시작하는 작은 Todo 앱을 단계별로 발전시키며 Claude Code 사용법을 익힙니다.
 
+## 프로젝트 개요
+
+Next.js App Router 기반의 Todo 앱으로, Server Components를 우선적으로 사용하고 클라이언트 상태는 최소화하는 방향으로 구성되어 있습니다. shadcn/ui 컴포넌트를 활용해 UI를 구성하며, 각 챕터별 브랜치를 통해 기능을 단계적으로 추가해 나갑니다.
+
+## 실행 방법
+
+```bash
+bun install
+bun dev
+```
+
+`bun install`로 의존성을 설치한 뒤 `bun dev`로 개발 서버를 실행하면 [http://localhost:3000](http://localhost:3000) 에서 앱을 확인할 수 있습니다.
+
 ## 관련 링크
 
 - 강의 본문: https://docs.claude-hunt.com
